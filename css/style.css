@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+    display: flex;
+    width: 155px;
+    height: 155px;
+    background-color: rgb(197, 197, 197);
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+p{
+    user-select: none;
+    font-size: 20px;
+}
